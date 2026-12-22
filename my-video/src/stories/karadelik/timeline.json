@@ -1,0 +1,953 @@
+{
+	"storyId": "KaraDelik",
+	"fps": 30,
+	"durationInFrames": 2514,
+	"voiceStartFrame": 66,
+	"scenes": [
+		{
+			"id": "cold",
+			"anchor": null,
+			"transition": "none",
+			"intensity": 0.2,
+			"from": 0,
+			"to": 190
+		},
+		{
+			"id": "title",
+			"anchor": "Her şey",
+			"offset": -4.1,
+			"transition": "cut",
+			"intensity": 0.5,
+			"from": 190,
+			"to": 313
+		},
+		{
+			"id": "dogum",
+			"anchor": "Her şey",
+			"transition": "fade",
+			"intensity": 0.5,
+			"chapter": "I · DOĞUM",
+			"from": 313,
+			"to": 606
+		},
+		{
+			"id": "kalan",
+			"anchor": "Geriye kalan",
+			"transition": "flash",
+			"intensity": 0.6,
+			"from": 606,
+			"to": 729
+		},
+		{
+			"id": "gemi",
+			"anchor": "Şimdi bir",
+			"transition": "fade",
+			"intensity": 0.4,
+			"chapter": "II · YOLCULUK",
+			"from": 729,
+			"to": 991
+		},
+		{
+			"id": "yaklasma",
+			"anchor": "Yaklaştıkça",
+			"transition": "fade",
+			"intensity": 0.6,
+			"from": 991,
+			"to": 1235
+		},
+		{
+			"id": "spagetti",
+			"anchor": "Küçük bir",
+			"transition": "cut",
+			"intensity": 0.9,
+			"from": 1235,
+			"to": 1519
+		},
+		{
+			"id": "gecis",
+			"anchor": "Ama dev",
+			"transition": "fade",
+			"intensity": 0.4,
+			"chapter": "III · OLAY UFKU",
+			"from": 1519,
+			"to": 1654
+		},
+		{
+			"id": "dis",
+			"anchor": "Dışarıdan",
+			"transition": "fade",
+			"intensity": 0.5,
+			"from": 1654,
+			"to": 1891
+		},
+		{
+			"id": "ic",
+			"anchor": "İçeride ise",
+			"transition": "flash",
+			"intensity": 0.8,
+			"chapter": "IV · TEKİLLİK",
+			"from": 1891,
+			"to": 2095
+		},
+		{
+			"id": "son",
+			"anchor": "Ve o noktada",
+			"transition": "fade",
+			"intensity": 0.3,
+			"from": 2095,
+			"to": 2237
+		},
+		{
+			"id": "final",
+			"anchor": "Başına gelseydi",
+			"transition": "fade",
+			"intensity": 0.3,
+			"from": 2237,
+			"to": 2514
+		}
+	],
+	"hits": [
+		{
+			"id": "titleIn",
+			"word": "Her şey",
+			"offset": -4.1,
+			"kind": "boom",
+			"frame": 195
+		},
+		{
+			"id": "biter",
+			"word": "biter",
+			"kind": "tick",
+			"frame": 474
+		},
+		{
+			"id": "collapse",
+			"word": "çöker",
+			"kind": "implode",
+			"frame": 571
+		},
+		{
+			"id": "reveal",
+			"word": "kara delik",
+			"kind": "boom",
+			"frame": 659
+		},
+		{
+			"id": "sgr",
+			"word": "Sagittarius",
+			"kind": "swell",
+			"frame": 878
+		},
+		{
+			"id": "ring",
+			"word": "büyür",
+			"kind": "swell",
+			"frame": 1065
+		},
+		{
+			"id": "die",
+			"word": "ölürdün",
+			"kind": "sting",
+			"frame": 1295
+		},
+		{
+			"id": "spag",
+			"word": "spagettileşme",
+			"kind": "stretch",
+			"frame": 1456
+		},
+		{
+			"id": "cross",
+			"word": "geçersin",
+			"kind": "hush",
+			"frame": 1617
+		},
+		{
+			"id": "freeze",
+			"word": "donmuş",
+			"kind": "tick",
+			"frame": 1798
+		},
+		{
+			"id": "sing",
+			"word": "tekilliğe",
+			"kind": "implode",
+			"frame": 1983
+		},
+		{
+			"id": "minute",
+			"word": "dakika sürer",
+			"kind": "tick",
+			"frame": 2053
+		},
+		{
+			"id": "unknown",
+			"word": "bilmiyor",
+			"kind": "boom",
+			"frame": 2168
+		},
+		{
+			"id": "q",
+			"word": "düşünürdün",
+			"kind": "sting",
+			"frame": 2311
+		}
+	],
+	"words": [
+		{
+			"text": "Evrende",
+			"startMs": 2281,
+			"endMs": 2761
+		},
+		{
+			"text": "öyle",
+			"startMs": 2841,
+			"endMs": 3081
+		},
+		{
+			"text": "yerler",
+			"startMs": 3161,
+			"endMs": 3401
+		},
+		{
+			"text": "var",
+			"startMs": 3481,
+			"endMs": 3641
+		},
+		{
+			"text": "ki...",
+			"startMs": 3721,
+			"endMs": 4361
+		},
+		{
+			"text": "ışık",
+			"startMs": 4441,
+			"endMs": 4681
+		},
+		{
+			"text": "bile",
+			"startMs": 4721,
+			"endMs": 4841
+		},
+		{
+			"text": "oradan",
+			"startMs": 4921,
+			"endMs": 5161
+		},
+		{
+			"text": "kaçamaz.",
+			"startMs": 5241,
+			"endMs": 6001
+		},
+		{
+			"text": "Her",
+			"startMs": 10593,
+			"endMs": 10641
+		},
+		{
+			"text": "şey,",
+			"startMs": 10721,
+			"endMs": 11121
+		},
+		{
+			"text": "bir",
+			"startMs": 11281,
+			"endMs": 11361
+		},
+		{
+			"text": "yıldızın",
+			"startMs": 11401,
+			"endMs": 11841
+		},
+		{
+			"text": "ölümüyle",
+			"startMs": 11921,
+			"endMs": 12321
+		},
+		{
+			"text": "başlar.",
+			"startMs": 12401,
+			"endMs": 13121
+		},
+		{
+			"text": "Güneş'ten",
+			"startMs": 13148,
+			"endMs": 13681
+		},
+		{
+			"text": "en",
+			"startMs": 13761,
+			"endMs": 13841
+		},
+		{
+			"text": "az",
+			"startMs": 13921,
+			"endMs": 14081
+		},
+		{
+			"text": "yirmi",
+			"startMs": 14161,
+			"endMs": 14361
+		},
+		{
+			"text": "kat",
+			"startMs": 14401,
+			"endMs": 14641
+		},
+		{
+			"text": "ağır",
+			"startMs": 14681,
+			"endMs": 14881
+		},
+		{
+			"text": "bir",
+			"startMs": 14921,
+			"endMs": 14961
+		},
+		{
+			"text": "yıldızın",
+			"startMs": 15001,
+			"endMs": 15361
+		},
+		{
+			"text": "yakıtı",
+			"startMs": 15401,
+			"endMs": 15681
+		},
+		{
+			"text": "biter.",
+			"startMs": 15814,
+			"endMs": 16321
+		},
+		{
+			"text": "Çekirdeği,",
+			"startMs": 16361,
+			"endMs": 17041
+		},
+		{
+			"text": "bir",
+			"startMs": 17081,
+			"endMs": 17121
+		},
+		{
+			"text": "saniyeden",
+			"startMs": 17201,
+			"endMs": 17681
+		},
+		{
+			"text": "kısa",
+			"startMs": 17761,
+			"endMs": 17921
+		},
+		{
+			"text": "sürede",
+			"startMs": 18001,
+			"endMs": 18321
+		},
+		{
+			"text": "kendi",
+			"startMs": 18361,
+			"endMs": 18641
+		},
+		{
+			"text": "üstüne",
+			"startMs": 18761,
+			"endMs": 18961
+		},
+		{
+			"text": "çöker.",
+			"startMs": 19041,
+			"endMs": 19681
+		},
+		{
+			"text": "Geriye",
+			"startMs": 20361,
+			"endMs": 20601
+		},
+		{
+			"text": "kalan",
+			"startMs": 20681,
+			"endMs": 20921
+		},
+		{
+			"text": "şey...",
+			"startMs": 21081,
+			"endMs": 21721
+		},
+		{
+			"text": "bir",
+			"startMs": 21801,
+			"endMs": 21881
+		},
+		{
+			"text": "kara",
+			"startMs": 21961,
+			"endMs": 22121
+		},
+		{
+			"text": "delik.",
+			"startMs": 22201,
+			"endMs": 23001
+		},
+		{
+			"text": "Şimdi,",
+			"startMs": 24441,
+			"endMs": 24961
+		},
+		{
+			"text": "bir",
+			"startMs": 25001,
+			"endMs": 25041
+		},
+		{
+			"text": "uzay",
+			"startMs": 25121,
+			"endMs": 25361
+		},
+		{
+			"text": "gemisinde",
+			"startMs": 25441,
+			"endMs": 25761
+		},
+		{
+			"text": "olduğunu",
+			"startMs": 25841,
+			"endMs": 26081
+		},
+		{
+			"text": "düşün.",
+			"startMs": 26161,
+			"endMs": 26721
+		},
+		{
+			"text": "Hedefin,",
+			"startMs": 26828,
+			"endMs": 27281
+		},
+		{
+			"text": "Samanyolu'nun",
+			"startMs": 27361,
+			"endMs": 27921
+		},
+		{
+			"text": "merkezindeki",
+			"startMs": 28001,
+			"endMs": 28561
+		},
+		{
+			"text": "dev:",
+			"startMs": 28721,
+			"endMs": 29201
+		},
+		{
+			"text": "Sagittarius",
+			"startMs": 29254,
+			"endMs": 29841
+		},
+		{
+			"text": "A",
+			"startMs": 29921,
+			"endMs": 30001
+		},
+		{
+			"text": "yıldız.",
+			"startMs": 30081,
+			"endMs": 30721
+		},
+		{
+			"text": "Güneş'ten",
+			"startMs": 30748,
+			"endMs": 31281
+		},
+		{
+			"text": "dört",
+			"startMs": 31321,
+			"endMs": 31441
+		},
+		{
+			"text": "milyon",
+			"startMs": 31601,
+			"endMs": 31841
+		},
+		{
+			"text": "kat",
+			"startMs": 31921,
+			"endMs": 32081
+		},
+		{
+			"text": "ağır.",
+			"startMs": 32161,
+			"endMs": 32641
+		},
+		{
+			"text": "Yaklaştıkça,",
+			"startMs": 33194,
+			"endMs": 34021
+		},
+		{
+			"text": "etrafını",
+			"startMs": 34101,
+			"endMs": 34501
+		},
+		{
+			"text": "saran",
+			"startMs": 34581,
+			"endMs": 34821
+		},
+		{
+			"text": "ışık",
+			"startMs": 34861,
+			"endMs": 35061
+		},
+		{
+			"text": "halkası",
+			"startMs": 35114,
+			"endMs": 35461
+		},
+		{
+			"text": "büyür.",
+			"startMs": 35501,
+			"endMs": 36021
+		},
+		{
+			"text": "Arkadaki",
+			"startMs": 36101,
+			"endMs": 36421
+		},
+		{
+			"text": "yıldızların",
+			"startMs": 36501,
+			"endMs": 36981
+		},
+		{
+			"text": "görüntüsü",
+			"startMs": 37021,
+			"endMs": 37461
+		},
+		{
+			"text": "bükülür.",
+			"startMs": 37541,
+			"endMs": 38181
+		},
+		{
+			"text": "Uzay,",
+			"startMs": 38221,
+			"endMs": 38661
+		},
+		{
+			"text": "gözünün",
+			"startMs": 38701,
+			"endMs": 39061
+		},
+		{
+			"text": "önünde",
+			"startMs": 39101,
+			"endMs": 39381
+		},
+		{
+			"text": "eğrilir.",
+			"startMs": 39461,
+			"endMs": 40261
+		},
+		{
+			"text": "Küçük",
+			"startMs": 41318,
+			"endMs": 41501
+		},
+		{
+			"text": "bir",
+			"startMs": 41581,
+			"endMs": 41661
+		},
+		{
+			"text": "kara",
+			"startMs": 41714,
+			"endMs": 41821
+		},
+		{
+			"text": "delik",
+			"startMs": 41901,
+			"endMs": 42061
+		},
+		{
+			"text": "olsaydı,",
+			"startMs": 42141,
+			"endMs": 42861
+		},
+		{
+			"text": "burada",
+			"startMs": 42901,
+			"endMs": 43101
+		},
+		{
+			"text": "ölürdün.",
+			"startMs": 43181,
+			"endMs": 43821
+		},
+		{
+			"text": "Ayaklarına",
+			"startMs": 43861,
+			"endMs": 44301
+		},
+		{
+			"text": "etki",
+			"startMs": 44381,
+			"endMs": 44541
+		},
+		{
+			"text": "eden",
+			"startMs": 44621,
+			"endMs": 44781
+		},
+		{
+			"text": "çekim,",
+			"startMs": 44861,
+			"endMs": 45261
+		},
+		{
+			"text": "başına",
+			"startMs": 45301,
+			"endMs": 45581
+		},
+		{
+			"text": "etki",
+			"startMs": 45661,
+			"endMs": 45821
+		},
+		{
+			"text": "edenden",
+			"startMs": 45861,
+			"endMs": 46221
+		},
+		{
+			"text": "çok",
+			"startMs": 46301,
+			"endMs": 46461
+		},
+		{
+			"text": "daha",
+			"startMs": 46541,
+			"endMs": 46701
+		},
+		{
+			"text": "güçlü",
+			"startMs": 46741,
+			"endMs": 46941
+		},
+		{
+			"text": "olurdu.",
+			"startMs": 47021,
+			"endMs": 47581
+		},
+		{
+			"text": "Bilim",
+			"startMs": 47608,
+			"endMs": 47741
+		},
+		{
+			"text": "insanları",
+			"startMs": 47821,
+			"endMs": 48221
+		},
+		{
+			"text": "buna",
+			"startMs": 48301,
+			"endMs": 48461
+		},
+		{
+			"text": "spagettileşme",
+			"startMs": 48541,
+			"endMs": 49341
+		},
+		{
+			"text": "der.",
+			"startMs": 49461,
+			"endMs": 49901
+		},
+		{
+			"text": "Ama",
+			"startMs": 50770,
+			"endMs": 50861
+		},
+		{
+			"text": "dev",
+			"startMs": 51021,
+			"endMs": 51181
+		},
+		{
+			"text": "bir",
+			"startMs": 51221,
+			"endMs": 51261
+		},
+		{
+			"text": "kara",
+			"startMs": 51341,
+			"endMs": 51501
+		},
+		{
+			"text": "delikte,",
+			"startMs": 51581,
+			"endMs": 52141
+		},
+		{
+			"text": "olay",
+			"startMs": 52221,
+			"endMs": 52381
+		},
+		{
+			"text": "ufkunu",
+			"startMs": 52461,
+			"endMs": 52781
+		},
+		{
+			"text": "hiçbir",
+			"startMs": 52821,
+			"endMs": 53101
+		},
+		{
+			"text": "şey",
+			"startMs": 53141,
+			"endMs": 53261
+		},
+		{
+			"text": "hissetmeden",
+			"startMs": 53368,
+			"endMs": 53821
+		},
+		{
+			"text": "geçersin.",
+			"startMs": 53901,
+			"endMs": 54621
+		},
+		{
+			"text": "Dışarıdan",
+			"startMs": 55274,
+			"endMs": 55621
+		},
+		{
+			"text": "seni",
+			"startMs": 55701,
+			"endMs": 55861
+		},
+		{
+			"text": "izleyen",
+			"startMs": 55941,
+			"endMs": 56181
+		},
+		{
+			"text": "biri",
+			"startMs": 56261,
+			"endMs": 56421
+		},
+		{
+			"text": "içinse;",
+			"startMs": 56461,
+			"endMs": 57141
+		},
+		{
+			"text": "yavaşlar,",
+			"startMs": 57181,
+			"endMs": 57941
+		},
+		{
+			"text": "kızıla",
+			"startMs": 57981,
+			"endMs": 58341
+		},
+		{
+			"text": "kayar",
+			"startMs": 58448,
+			"endMs": 58661
+		},
+		{
+			"text": "ve",
+			"startMs": 58821,
+			"endMs": 58901
+		},
+		{
+			"text": "ufkun",
+			"startMs": 58981,
+			"endMs": 59221
+		},
+		{
+			"text": "kıyısında",
+			"startMs": 59301,
+			"endMs": 59781
+		},
+		{
+			"text": "donmuş",
+			"startMs": 59941,
+			"endMs": 60341
+		},
+		{
+			"text": "gibi",
+			"startMs": 60381,
+			"endMs": 60581
+		},
+		{
+			"text": "solup",
+			"startMs": 60661,
+			"endMs": 60821
+		},
+		{
+			"text": "gidersin.",
+			"startMs": 60901,
+			"endMs": 61701
+		},
+		{
+			"text": "İçeride",
+			"startMs": 63170,
+			"endMs": 63501
+		},
+		{
+			"text": "ise",
+			"startMs": 63581,
+			"endMs": 63821
+		},
+		{
+			"text": "bütün",
+			"startMs": 63981,
+			"endMs": 64221
+		},
+		{
+			"text": "yollar",
+			"startMs": 64301,
+			"endMs": 64621
+		},
+		{
+			"text": "tek",
+			"startMs": 64701,
+			"endMs": 64861
+		},
+		{
+			"text": "bir",
+			"startMs": 64901,
+			"endMs": 64941
+		},
+		{
+			"text": "noktaya",
+			"startMs": 65021,
+			"endMs": 65341
+		},
+		{
+			"text": "çıkar:",
+			"startMs": 65381,
+			"endMs": 66061
+		},
+		{
+			"text": "tekilliğe.",
+			"startMs": 66101,
+			"endMs": 66941
+		},
+		{
+			"text": "Oraya",
+			"startMs": 66981,
+			"endMs": 67181
+		},
+		{
+			"text": "ulaşman,",
+			"startMs": 67301,
+			"endMs": 67821
+		},
+		{
+			"text": "en",
+			"startMs": 67901,
+			"endMs": 67981
+		},
+		{
+			"text": "fazla",
+			"startMs": 68061,
+			"endMs": 68301
+		},
+		{
+			"text": "bir",
+			"startMs": 68341,
+			"endMs": 68381
+		},
+		{
+			"text": "dakika",
+			"startMs": 68421,
+			"endMs": 68701
+		},
+		{
+			"text": "sürer.",
+			"startMs": 68781,
+			"endMs": 69341
+		},
+		{
+			"text": "Ve",
+			"startMs": 69981,
+			"endMs": 70021
+		},
+		{
+			"text": "o",
+			"startMs": 70101,
+			"endMs": 70141
+		},
+		{
+			"text": "noktada",
+			"startMs": 70181,
+			"endMs": 70581
+		},
+		{
+			"text": "ne",
+			"startMs": 70661,
+			"endMs": 70741
+		},
+		{
+			"text": "olduğunu...",
+			"startMs": 70821,
+			"endMs": 71541
+		},
+		{
+			"text": "henüz",
+			"startMs": 71621,
+			"endMs": 71861
+		},
+		{
+			"text": "kimse",
+			"startMs": 71981,
+			"endMs": 72181
+		},
+		{
+			"text": "bilmiyor.",
+			"startMs": 72261,
+			"endMs": 72981
+		},
+		{
+			"text": "Başına",
+			"startMs": 74718,
+			"endMs": 74901
+		},
+		{
+			"text": "gelseydi...",
+			"startMs": 74981,
+			"endMs": 76021
+		},
+		{
+			"text": "o",
+			"startMs": 76061,
+			"endMs": 76101
+		},
+		{
+			"text": "son",
+			"startMs": 76181,
+			"endMs": 76341
+		},
+		{
+			"text": "dakikada",
+			"startMs": 76381,
+			"endMs": 76821
+		},
+		{
+			"text": "ne",
+			"startMs": 76901,
+			"endMs": 76981
+		},
+		{
+			"text": "düşünürdün?",
+			"startMs": 77034,
+			"endMs": 77781
+		}
+	]
+}

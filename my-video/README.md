@@ -6,6 +6,18 @@
 Her video **1080×1920, 30 fps, 50–60 sn**, Türkçe anlatıcı + Türkçe altyazı. Bütün görseller React/SVG/CSS ile
 programatik olarak çizilir (fotoğraf, stok görsel veya slayt yok).
 
+## 🎬 Belgesel modu (16:9, three.js) — "OLAY UFKU"
+
+```bash
+npm run doc:episode -- karadelik     # ses boşlukları → müzik → three.js render → FFmpeg master → kapak → QC
+python3 -I scripts/pinterest-research.py   # Pinterest moodboard → research/pinterest/ (görseller git'e girmez)
+```
+
+- `src/stories/karadelik/gl/blackhole.glsl.ts` — Schwarzschild ışın izleyici (ışık bükülmesi, foton halkası, Doppler'li disk)
+- `src/stories/karadelik/gl/Objects.tsx` — yıldız, süpernova kabuğu, uzay gemisi, astronot, tekillik tüneli (three.js)
+- `src/stories/karadelik/overlays.tsx` — belgesel başlığı, bölüm kartları, alt bilgi bantları, HUD, alt yazı, film greni
+- `scripts/doc-prepare.mjs` (nefes boşluklu anlatım), `scripts/doc-score.mjs` (drone müzik + efekt), `scripts/doc-episode.mjs`
+
 ## Tek komutla bölüm üretimi
 
 ```bash

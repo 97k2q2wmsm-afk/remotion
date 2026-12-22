@@ -1,0 +1,70 @@
+{
+  "id": "KaraDelik",
+  "channel": "basina-gelseydi",
+  "series": "Başına Gelseydi · Belgesel",
+  "episode": 1,
+  "title": "Olay Ufku: Bir Kara Deliğe Düşseydin?",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "voice": {
+    "raw": "scripts/data/karadelik/voice_raw.mp3",
+    "words": "scripts/data/karadelik/words_raw.json",
+    "tempo": 1.0,
+    "leadInSeconds": 2.2,
+    "tailSeconds": 6.0,
+    "gaps": [
+      {"before": "Her şey", "seconds": 4.2},
+      {"before": "Geriye kalan", "seconds": 0.6},
+      {"before": "Şimdi bir", "seconds": 1.4},
+      {"before": "Yaklaştıkça", "seconds": 0.5},
+      {"before": "Küçük bir", "seconds": 1.0},
+      {"before": "Ama dev", "seconds": 0.8},
+      {"before": "Dışarıdan", "seconds": 0.6},
+      {"before": "İçeride ise", "seconds": 1.4},
+      {"before": "Ve o noktada", "seconds": 0.6},
+      {"before": "Başına gelseydi", "seconds": 1.6}
+    ],
+    "provider": "ElevenLabs eleven_v4 · Cem - Deep documentary narrator (mScWJwY9Ty24PwwvyNcA)"
+  },
+  "music": {"bpm": 60, "root": 38},
+  "rules": [
+    "Yıldız kökenli kara delikler, yaklaşık 20 Güneş kütlesinden ağır yıldızların çekirdek çöküşüyle oluşur; çekirdek çöküşü saniyenin çok altında gerçekleşir.",
+    "Sagittarius A*: ~4,3 milyon Güneş kütlesi, ~26.000 ışık yılı uzaklıkta; Olay Ufku Teleskobu görüntüsü 2022'de yayımlandı.",
+    "Schwarzschild yarıçapı r_s = 2GM/c²; Sgr A* için ≈ 12,7 milyon km. Foton küresi 1,5 r_s, en içteki kararlı yörünge (ISCO) 3 r_s.",
+    "Gelgit (spagettileşme): ~10 Güneş kütleli kara delikte ölümcül gerilme ufkun yüzlerce km dışında başlar; Sgr A* gibi dev bir kara delikte ufuk fark edilmeden geçilir.",
+    "Uzaktaki gözlemci düşen cismi yavaşlarken, kızıla kayarken ve sönükleşirken görür; ufku geçişini asla tam göremez. Düşen kişi ise ufku sonlu sürede geçer.",
+    "Ufuk içinde tekillik geleceğe dönüşür; ufuktan tekilliğe en uzun öz-zaman πGM/c³ ≈ 66 sn (Sgr A* için) → 'en fazla bir dakika'.",
+    "Tekillikte ne olduğu bilinmiyor: genel görelilik orada geçerliliğini yitirir, kuantum kütleçekimi teorisi yok."
+  ],
+  "scenes": [
+    {"id": "cold",     "anchor": null,              "transition": "none",  "intensity": 0.2},
+    {"id": "title",    "anchor": "Her şey", "offset": -4.1, "transition": "cut", "intensity": 0.5},
+    {"id": "dogum",    "anchor": "Her şey",         "transition": "fade",  "intensity": 0.5, "chapter": "I · DOĞUM"},
+    {"id": "kalan",    "anchor": "Geriye kalan",    "transition": "flash", "intensity": 0.6},
+    {"id": "gemi",     "anchor": "Şimdi bir",       "transition": "fade",  "intensity": 0.4, "chapter": "II · YOLCULUK"},
+    {"id": "yaklasma", "anchor": "Yaklaştıkça",     "transition": "fade",  "intensity": 0.6},
+    {"id": "spagetti", "anchor": "Küçük bir",       "transition": "cut",   "intensity": 0.9},
+    {"id": "gecis",    "anchor": "Ama dev",         "transition": "fade",  "intensity": 0.4, "chapter": "III · OLAY UFKU"},
+    {"id": "dis",      "anchor": "Dışarıdan",       "transition": "fade",  "intensity": 0.5},
+    {"id": "ic",       "anchor": "İçeride ise",     "transition": "flash", "intensity": 0.8, "chapter": "IV · TEKİLLİK"},
+    {"id": "son",      "anchor": "Ve o noktada",    "transition": "fade",  "intensity": 0.3},
+    {"id": "final",    "anchor": "Başına gelseydi", "transition": "fade",  "intensity": 0.3}
+  ],
+  "hits": [
+    {"id": "titleIn",  "word": "Her şey", "offset": -4.1, "kind": "boom"},
+    {"id": "biter",    "word": "biter",       "kind": "tick"},
+    {"id": "collapse", "word": "çöker",       "kind": "implode"},
+    {"id": "reveal",   "word": "kara delik",  "kind": "boom"},
+    {"id": "sgr",      "word": "Sagittarius", "kind": "swell"},
+    {"id": "ring",     "word": "büyür",       "kind": "swell"},
+    {"id": "die",      "word": "ölürdün",     "kind": "sting"},
+    {"id": "spag",     "word": "spagettileşme", "kind": "stretch"},
+    {"id": "cross",    "word": "geçersin",    "kind": "hush"},
+    {"id": "freeze",   "word": "donmuş",      "kind": "tick"},
+    {"id": "sing",     "word": "tekilliğe",   "kind": "implode"},
+    {"id": "minute",   "word": "dakika sürer", "kind": "tick"},
+    {"id": "unknown",  "word": "bilmiyor",    "kind": "boom"},
+    {"id": "q",        "word": "düşünürdün",  "kind": "sting"}
+  ]
+}
